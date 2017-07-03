@@ -20,13 +20,13 @@
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+The objective of the game is to score as high as possible. The player's score increases when they avoid obstacles
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+The player avoids obstacles that come from above by tapping on either the left or right side of the screen.
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+There is only one game scene and it contains the player and the tower with obstacles attached.
 
 [Back to top ^](#)
 
@@ -35,16 +35,22 @@
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* Main Menu
+* Main game
+* Game over
 
 #### Controls/Input
-[describe the control scheme used in the game]
+The player is controlled by tapping on either the left or right side of the screen. When the left side is tapped, the player moves to the left side and when the right side is tapped, they player is moved to the right side of the screen.
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  * Gamescene
+  * Character
+  * Obstacle
 * SKS
-  * [list SKS files you will need to create]
+  * Main Scene
+  * Main Menu
+  * Game over
 
 [Back to top ^](#)
 
